@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+body{
+@apply bg-slate-100
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE */
+  scrollbar-width: none;     /* Firefox */
+}
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+body {
+  overflow-y: scroll;
+}
